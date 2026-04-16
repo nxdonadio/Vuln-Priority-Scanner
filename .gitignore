@@ -1,0 +1,4 @@
+# Ignore any OS-specific files
+.DS_Store
+*.swp
+*.log
